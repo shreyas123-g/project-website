@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="220" height="48" viewBox="0 0 220 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="fleur logo dark">
+  <defs>
+    <style>
+      .s{font-family:'Playfair Display', Georgia, serif; font-size:36px; font-weight:400; fill:#222222; font-style:italic;}
+    </style>
+  </defs>
+  <text x="0" y="34" class="s">fleur</text>
+</svg>
